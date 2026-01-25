@@ -1,0 +1,73 @@
+/* Общие стили для страницы */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff; /* светлый фон */
+    color: #2ecc71; /* зелёный текст */
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Главный заголовок */
+#main-title {
+    color: #0b3d91; /* тёмно-синий */
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+/* Заголовок контактов */
+#contacts-title {
+    color: #0b3d91; /* тёмно-синий */
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+/* Абзацы */
+.intro, .photo-info, .navigation-intro {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Контакты */
+.contacts {
+    font-size: 18px;
+}
+
+.contacts .phone {
+    font-weight: bold;
+}
+
+.contacts .email {
+    color: #e74c3c; /* красная ссылка */
+    text-decoration: none;
+}
+
+.contacts .email:hover {
+    text-decoration: underline;
+}
+
+/* Навигация */
+#navigation {
+    list-style: none;
+    padding: 0;
+}
+
+#navigation li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+#navigation .nav-link {
+    text-decoration: none;
+    color: #9b59b6; /* фиолетовая ссылка */
+    font-weight: bold;
+    font-size: 18px;
+}
+
+#navigation .nav-link:hover {
+    text-decoration: underline;
+}
+  
+ 
